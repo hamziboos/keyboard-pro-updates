@@ -1,0 +1,54 @@
+{
+  "config_version": 1,
+  "app_update": {
+    "latest_version_code": 331,
+    "latest_version_name": "3.3.1",
+    "force_update": false,
+    "apk_download_url": "https://github.com",
+    "changelog_ar": "تحسينات في السرعة وإضافة مؤثرات جديدة"
+  },
+  "announcement": {
+    "enabled": false,
+    "title": "أهلاً بك في Keyboard Pro",
+    "message": "تم تفعيل ميزات جديدة تلقائياً!",
+    "action_url": ""
+  },
+  "keyboard_controls": {
+    "default_height_dp": 260,
+    "key_corner_radius_dp": 8,
+    "show_number_row": true,
+    "enable_vibration": true,
+    "enable_sound": true,
+    "top_bar_tools": {
+      "show_quick_tools": true,
+      "show_translate": true,
+      "show_clipboard": true,
+      "show_screenshot": true
+    }
+  },
+  "effects": {
+    "force_seasonal_effect": "NONE",
+    "available_effects": ["NONE", "RAIN", "SNOW", "AUTUMN", "ROSES"]
+  },
+  "vip_controls": {
+    "unlock_all_vip_free": false,
+    "vip_badge_text": "VIP"
+  },
+  "remote_themes": [
+    {
+      "id": "remote_royal_gold",
+      "name_ar": "الذهبي الملكي",
+      "is_vip": false,
+      "bg_color": "#121212",
+      "key_bg_color": "#1E1E1E",
+      "key_text_color": "#FFD700",
+      "accent_color": "#FFA000"
+    }
+  ],
+  "remote_shortcuts": [
+    {
+      "trigger": "سل",
+      "replacement": "السلام عليكم ورحمة الله وبركاته"
+    }
+  ]
+}
